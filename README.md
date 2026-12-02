@@ -15,5 +15,5 @@
 
 
 
-link do mojega github: ![github](https://github.com/matejcusin) ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+link do mojega github: ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) ![github](https://github.com/matejcusin) 
 
