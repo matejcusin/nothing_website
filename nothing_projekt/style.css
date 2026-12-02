@@ -1,0 +1,1414 @@
+
+/* =================================
+   OSNOVNE NASTAVITVE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080808;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* =================================
+   NAVIGACIJSKA VRSTICA
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #242424;
+    background-color: #080808;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #e63939;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #aaa;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-button {
+    border: 1px solid #555;
+    padding: 11px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 680px;
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+
+    background-image:
+    radial-gradient(#292929 1px, transparent 1px);
+
+    background-size: 22px 22px;
+}
+
+.hero-content {
+    max-width: 550px;
+    z-index: 2;
+}
+
+.overline {
+    color: #e63939;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(75px, 11vw, 145px);
+    font-weight: 900;
+    letter-spacing: -9px;
+    line-height: 1;
+}
+
+.hero h1 span {
+    color: #e63939;
+}
+
+.hero h2 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 25px;
+}
+
+.hero-description {
+    max-width: 440px;
+    color: #999;
+    margin: 20px 0 35px;
+    font-size: 15px;
+}
+
+.main-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #f2f2f2;
+    color: #080808;
+    padding: 16px 24px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+.main-button:hover {
+    background-color: #e63939;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.hero-image {
+    width: 43%;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 40px #000);
+}
+
+.image-label {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #555;
+    padding-top: 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+.hero-decoration {
+    position: absolute;
+    bottom: 30px;
+    right: 7%;
+    color: #333;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+
+/* =================================
+   SPLOŠNE NASTAVITVE RAZDELKOV
+================================= */
+
+.section {
+    padding: 110px 9%;
+}
+
+.section-heading {
+    margin-bottom: 65px;
+}
+
+.section-heading h2 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    font-weight: 800;
+}
+
+.section-description {
+    color: #888;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+
+/* =================================
+   O ZNAMKI
+================================= */
+
+.about {
+    background-color: #0c0c0c;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 80px;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #999;
+    margin-bottom: 20px;
+    max-width: 700px;
+    font-size: 15px;
+}
+
+.about-text strong {
+    color: white;
+}
+
+.about-text em {
+    color: #ddd;
+}
+
+.about-highlight {
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.big-number {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.about-highlight p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #777;
+    margin: 5px 0 25px;
+}
+
+.about-highlight hr {
+    border: none;
+    border-top: 1px solid #333;
+    margin: 25px 0;
+}
+
+.design-banner {
+    position: relative;
+    overflow: hidden;
+    margin-top: 100px;
+    padding: 80px 30px;
+    border: 1px solid #333;
+    text-align: center;
+    background-color: #101010;
+}
+
+.design-banner h3 {
+    position: relative;
+    font-size: clamp(25px, 5vw, 48px);
+    letter-spacing: 3px;
+    z-index: 2;
+}
+
+.design-banner p {
+    position: relative;
+    color: #999;
+    margin-top: 15px;
+    z-index: 2;
+}
+
+.dot-pattern {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+    radial-gradient(#555 1px, transparent 1px);
+
+    background-size: 15px 15px;
+    opacity: 0.15;
+}
+
+.design-description {
+    margin-top: 55px;
+    max-width: 750px;
+}
+
+.design-description h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.design-description p {
+    color: #999;
+}
+
+
+/* =================================
+   KARTICE TELEFONOV
+================================= */
+
+.phones {
+    background-color: #080808;
+}
+
+.phone-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.phone-card {
+    border: 1px solid #292929;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #101010;
+    transition: 0.35s;
+}
+
+.phone-card:hover {
+    transform: translateY(-8px);
+    border-color: #777;
+    box-shadow: 0 15px 35px rgba(255,255,255,0.04);
+}
+
+.phone-image {
+    position: relative;
+    height: 330px;
+    background-color: #141414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.phone-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.4s;
+}
+
+.phone-card:hover .phone-image img {
+    transform: scale(1.05);
+}
+
+.product-number {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.phone-info {
+    padding: 25px;
+}
+
+.product-category {
+    color: #e63939;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.phone-info h3 {
+    font-size: 28px;
+    margin: 8px 0 15px;
+}
+
+.phone-info > p:not(.product-category) {
+    font-size: 13px;
+    color: #999;
+    min-height: 95px;
+}
+
+.phone-info ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.phone-info li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #292929;
+    font-size: 11px;
+    color: #aaa;
+}
+
+.phone-info li span {
+    color: white;
+    font-weight: bold;
+}
+
+.phone-price {
+    padding: 20px 0;
+    border-top: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.phone-price span {
+    font-size: 10px;
+    color: #777;
+}
+
+.phone-price strong {
+    font-size: 24px;
+    margin-top: 5px;
+}
+
+.product-link {
+    display: block;
+    padding: 14px;
+    border: 1px solid #444;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.product-link:hover {
+    background-color: white;
+    color: black;
+}
+
+
+/* =================================
+   TABELA SPECIFIKACIJ
+================================= */
+
+.specifications {
+    background-color: #101010;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background-color: #e63939;
+    color: white;
+    padding: 18px 15px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 17px 15px;
+    border-bottom: 1px solid #303030;
+    color: #aaa;
+    font-size: 13px;
+}
+
+td:first-child {
+    color: white;
+    font-weight: bold;
+}
+
+tbody tr:hover {
+    background-color: #1a1a1a;
+}
+
+.table-note {
+    color: #777;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+
+/* =================================
+   ZAKAJ NOTHING
+================================= */
+
+.why-nothing {
+    background-color: #080808;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    padding: 35px 25px;
+    border: 1px solid #292929;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    border-color: #e63939;
+    background-color: #101010;
+    transform: translateY(-5px);
+}
+
+.feature-number {
+    color: #e63939;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.feature h3 {
+    font-size: 16px;
+    margin: 25px 0 15px;
+}
+
+.feature p {
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =================================
+   ZAKLJUCEK
+================================= */
+
+.final-section {
+    padding: 120px 20px;
+    text-align: center;
+    background-color: #111;
+    background-image:
+    radial-gradient(#333 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.final-section h2 {
+    font-size: clamp(55px, 10vw, 110px);
+    line-height: 1;
+    letter-spacing: -6px;
+    margin-bottom: 30px;
+}
+
+.final-section h2 span {
+    color: #e63939;
+}
+
+.final-section > p:not(.overline) {
+    max-width: 550px;
+    margin: 0 auto 35px;
+    color: #999;
+    font-size: 14px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    padding: 45px 9%;
+    background-color: #080808;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.footer-top p {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #292929;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 25px;
+    gap: 20px;
+}
+
+.footer-bottom p,
+.footer-links a {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+
+/* =================================
+   PRILAGODITEV TABLICAM
+================================= */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 20px 4%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 80px 5%;
+    }
+
+    .section {
+        padding: 85px 5%;
+    }
+
+    .phone-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =================================
+   PRILAGODITEV TELEFONOM
+================================= */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .nav-button {
+        font-size: 9px;
+        padding: 9px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 75px 7%;
+    }
+
+    .hero h1 {
+        font-size: 75px;
+        letter-spacing: -5px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-image {
+        width: 90%;
+        margin-top: 45px;
+    }
+
+    .hero-decoration {
+        display: none;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 42px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .phone-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .phone-image {
+        height: 350px;
+    }
+
+    .phone-info > p:not(.product-category) {
+        min-height: auto;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .design-banner {
+        padding: 60px 15px;
+    }
+
+    .design-banner h3 {
+        font-size: 25px;
+    }
+
+    .final-section h2 {
+        font-size: 55px;
+        letter-spacing: -3px;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+}
+/* =================================
+   NOTHING DOT-MATRIX & GLYPH DODATKI
+================================= */
+
+
+
+/* Fix za fiksno navigacijo, da je gumb vedno na dosegu */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-button {
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-family: 'DotGothic16', sans-serif;
+}
+
+/* Canvas ozadje v Hero sekciji */
+.hero {
+    background-image: none; /* Zamenjamo statične pike z živim canvasom */
+}
+
+#matrix-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Plavajoči Glyph svetlobni vmesnik ob desnem robu */
+.glyph-hud {
+    position: fixed;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    z-index: 99;
+    pointer-events: none;
+}
+
+.glyph-pill {
+    width: 6px;
+    height: 24px;
+    border-radius: 99px;
+    background-color: #262626;
+    transition: all 0.2s ease;
+}
+
+.glyph-track {
+    width: 6px;
+    height: 130px;
+    border-radius: 99px;
+    background-color: #1f1f1f;
+    overflow: hidden;
+    position: relative;
+}
+
+.glyph-fill {
+    width: 100%;
+    height: 0%;
+    background-color: #ffffff;
+    border-radius: 99px;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+    transition: height 0.1s linear;
+}
+
+.glyph-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #e63939;
+    box-shadow: 0 0 8px rgba(230, 57, 57, 0.6);
+    animation: nothingBlink 2s infinite;
+}
+
+/* Animacije ob interakciji */
+.glyph-hud.glyph-pulse .glyph-pill {
+    background-color: #ffffff;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+}
+
+.glyph-hud.glyph-flash .glyph-pill,
+.glyph-hud.glyph-flash .glyph-track {
+    background-color: #ffffff;
+    box-shadow: 0 0 18px #ffffff, 0 0 35px rgba(255, 255, 255, 0.7);
+}
+
+@keyframes nothingBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.25; }
+}
+
+@media (max-width: 650px) {
+    .glyph-hud {
+        right: 8px;
+    }
+}
+
+
+/* =================================
+   GLYPH INTERFACE SEKCIJA (NOTHING PHONE 2 SVG)
+================================= */
+
+.glyph-section {
+    background-color: #080808;
+    border-top: 1px solid #1f1f1f;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+.glyph-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.glyph-device-box {
+    background-color: #101010;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background-image: radial-gradient(#242424 1px, transparent 1px);
+    background-size: 16px 16px;
+}
+
+.glyph-radio {
+    display: none;
+}
+
+.glyph-phone-wrap {
+    width: 235px;
+    filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.85));
+}
+
+.np2-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Ugasnjeno stanje vseh 11 LED segmentov */
+.g-seg {
+    fill: none;
+    stroke: #484c52;
+    stroke-width: 7.5;
+    stroke-linecap: round;
+    transition: stroke 0.25s ease, filter 0.25s ease;
+}
+
+.g-seg-dot {
+    fill: #484c52;
+    transition: fill 0.25s ease, filter 0.25s ease;
+}
+
+/* Gumbi */
+.glyph-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.g-btn {
+    background-color: #161616;
+    color: #999;
+    border: 1px solid #333;
+    padding: 9px 13px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.25s;
+    user-select: none;
+}
+
+.g-btn:hover {
+    border-color: #777;
+    color: white;
+}
+
+/* Aktivni gumb */
+#mode-all:checked ~ .glyph-controls .btn-all,
+#mode-call:checked ~ .glyph-controls .btn-call,
+#mode-notif:checked ~ .glyph-controls .btn-notif,
+#mode-timer:checked ~ .glyph-controls .btn-timer,
+#mode-charge:checked ~ .glyph-controls .btn-charge {
+    background-color: #e63939;
+    border-color: #e63939;
+    color: white;
+}
+
+/* =========================================
+   ANIMACIJE POSAMEZNIH NAČINOV
+========================================= */
+
+/* 1. VSE LUČKE (kot na tvoji sliki) */
+#mode-all:checked ~ .glyph-phone-wrap .g-seg {
+    stroke: #ffffff;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow);
+}
+#mode-all:checked ~ .glyph-phone-wrap .g-seg-dot {
+    fill: #ffffff;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow);
+}
+
+/* 2. DOHODNI KLIC: Ritmično utripanje od zgoraj navzdol */
+#mode-call:checked ~ .glyph-phone-wrap .seg-cam-top,
+#mode-call:checked ~ .glyph-phone-wrap .seg-cam-bot {
+    animation: svgStrokePulse 1.2s infinite 0s;
+}
+#mode-call:checked ~ .glyph-phone-wrap .seg-slash {
+    animation: svgStrokePulse 1.2s infinite 0.15s;
+}
+#mode-call:checked ~ .glyph-phone-wrap .seg-mid-tl,
+#mode-call:checked ~ .glyph-phone-wrap .seg-mid-tc,
+#mode-call:checked ~ .glyph-phone-wrap .seg-mid-tr {
+    animation: svgStrokePulse 1.2s infinite 0.3s;
+}
+#mode-call:checked ~ .glyph-phone-wrap .seg-mid-left,
+#mode-call:checked ~ .glyph-phone-wrap .seg-mid-right,
+#mode-call:checked ~ .glyph-phone-wrap .seg-mid-bot {
+    animation: svgStrokePulse 1.2s infinite 0.45s;
+}
+#mode-call:checked ~ .glyph-phone-wrap .seg-usb-line {
+    animation: svgStrokePulse 1.2s infinite 0.6s;
+}
+#mode-call:checked ~ .glyph-phone-wrap .seg-usb-dot {
+    animation: svgFillPulse 1.2s infinite 0.75s;
+}
+
+/* 3. OBVESTILO (Essential Notification - poševna črta) */
+#mode-notif:checked ~ .glyph-phone-wrap .seg-slash {
+    animation: svgStrokePulse 1.8s infinite;
+}
+
+/* 4. TIMER (Postopno odštevanje okoli obroča in spodaj) */
+#mode-timer:checked ~ .glyph-phone-wrap .seg-mid-tl,
+#mode-timer:checked ~ .glyph-phone-wrap .seg-mid-tc,
+#mode-timer:checked ~ .glyph-phone-wrap .seg-mid-tr {
+    animation: timerOff1 3.2s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-wrap .seg-mid-left,
+#mode-timer:checked ~ .glyph-phone-wrap .seg-mid-right {
+    animation: timerOff2 3.2s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-wrap .seg-mid-bot {
+    animation: timerOff3 3.2s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-wrap .seg-usb-line {
+    animation: timerOff4 3.2s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-wrap .seg-usb-dot {
+    animation: timerDotOff 3.2s infinite;
+}
+
+/* 5. POLNJENJE (Od spodnje pike navzgor po spodnji črti) */
+#mode-charge:checked ~ .glyph-phone-wrap .seg-usb-dot {
+    animation: chargeDot 2s infinite;
+}
+#mode-charge:checked ~ .glyph-phone-wrap .seg-usb-line {
+    animation: chargeLine 2s infinite;
+}
+#mode-charge:checked ~ .glyph-phone-wrap .seg-mid-bot {
+    animation: chargeBotArc 2s infinite;
+}
+
+/* Keyframes za SVG */
+@keyframes svgStrokePulse {
+    0%, 100% { stroke: #484c52; filter: none; }
+    40% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+}
+
+@keyframes svgFillPulse {
+    0%, 100% { fill: #484c52; filter: none; }
+    40% { fill: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+}
+
+@keyframes timerOff1 {
+    0%, 18% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+    22%, 100% { stroke: #484c52; filter: none; }
+}
+@keyframes timerOff2 {
+    0%, 38% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+    42%, 100% { stroke: #484c52; filter: none; }
+}
+@keyframes timerOff3 {
+    0%, 58% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+    62%, 100% { stroke: #484c52; filter: none; }
+}
+@keyframes timerOff4 {
+    0%, 78% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+    82%, 100% { stroke: #484c52; filter: none; }
+}
+@keyframes timerDotOff {
+    0%, 92% { fill: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+    96%, 100% { fill: #484c52; filter: none; }
+}
+
+@keyframes chargeDot {
+    0%, 100% { fill: #484c52; filter: none; }
+    15%, 85% { fill: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+}
+@keyframes chargeLine {
+    0%, 30%, 100% { stroke: #484c52; filter: none; }
+    45%, 85% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+}
+@keyframes chargeBotArc {
+    0%, 55%, 100% { stroke: #484c52; filter: none; }
+    70%, 85% { stroke: #ffffff; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));(#glyph-glow); }
+}
+
+/* Desni stolpec z opisi */
+.glyph-details {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.glyph-item {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #242424;
+}
+
+.glyph-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.glyph-item h3 {
+    font-size: 18px;
+    margin: 12px 0;
+    letter-spacing: 0.5px;
+}
+
+.glyph-item p {
+    color: #999;
+    font-size: 14px;
+    max-width: 540px;
+}
+
+@media (max-width: 900px) {
+    .glyph-showcase {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+}
+
+.glyph-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.glyph-device-box {
+    background-color: #101010;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 45px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    background-image: radial-gradient(#242424 1px, transparent 1px);
+    background-size: 16px 16px;
+}
+
+.glyph-radio {
+    display: none;
+}
+
+/* Stiliziran obris Nothing telefona */
+.glyph-phone-outline {
+    width: 210px;
+    height: 410px;
+    border: 2px solid #333;
+    border-radius: 34px;
+    background-color: #0b0b0b;
+    position: relative;
+    box-shadow: inset 0 0 25px rgba(255, 255, 255, 0.03);
+}
+
+/* Osnovni videz ugasnjenih LED elementov */
+.g-light {
+    position: absolute;
+    border: 5px solid #262626;
+    transition: all 0.25s ease;
+}
+
+.g-ring {
+    top: 26px;
+    left: 26px;
+    width: 58px;
+    height: 92px;
+    border-radius: 30px;
+}
+
+.g-slash {
+    top: 38px;
+    right: 34px;
+    width: 6px;
+    height: 55px;
+    border: none;
+    background-color: #262626;
+    border-radius: 99px;
+    transform: rotate(35deg);
+}
+
+.g-center {
+    top: 145px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border-right-color: transparent;
+}
+
+.g-bottom {
+    bottom: 52px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 75px;
+    border: none;
+    background-color: #262626;
+    border-radius: 99px;
+}
+
+.g-dot-bottom {
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 8px;
+    height: 8px;
+    border: none;
+    background-color: #262626;
+    border-radius: 50%;
+}
+
+/* Gumbi */
+.glyph-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.g-btn {
+    background-color: #161616;
+    color: #999;
+    border: 1px solid #333;
+    padding: 10px 14px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.25s;
+    user-select: none;
+}
+
+.g-btn:hover {
+    border-color: #777;
+    color: white;
+}
+
+/* Aktivno stanje gumbov prek :checked */
+#mode-call:checked ~ .glyph-controls .btn-call,
+#mode-notif:checked ~ .glyph-controls .btn-notif,
+#mode-timer:checked ~ .glyph-controls .btn-timer,
+#mode-charge:checked ~ .glyph-controls .btn-charge {
+    background-color: #e63939;
+    border-color: #e63939;
+    color: white;
+}
+
+/* --- ANIMACIJE POSAMEZNIH NAČINOV --- */
+
+/* 1. DOHODNI KLIC: Ritmično utripanje vseh con */
+#mode-call:checked ~ .glyph-phone-outline .g-ring {
+    animation: glyphBorderPulse 1.4s infinite 0s;
+}
+#mode-call:checked ~ .glyph-phone-outline .g-slash {
+    animation: glyphBgPulse 1.4s infinite 0.15s;
+}
+#mode-call:checked ~ .glyph-phone-outline .g-center {
+    animation: glyphBorderPulse 1.4s infinite 0.3s;
+}
+#mode-call:checked ~ .glyph-phone-outline .g-bottom {
+    animation: glyphBgPulse 1.4s infinite 0.45s;
+}
+#mode-call:checked ~ .glyph-phone-outline .g-dot-bottom {
+    animation: glyphBgPulse 1.4s infinite 0.6s;
+}
+
+/* 2. OBVESTILA: Poševna črta ostane prižgana in rahlo diha */
+#mode-notif:checked ~ .glyph-phone-outline .g-slash {
+    animation: glyphBgPulse 1.8s infinite;
+}
+
+/* 3. GLYPH TIMER: Postopno ugašanje od zgoraj navzdol */
+#mode-timer:checked ~ .glyph-phone-outline .g-ring {
+    animation: timerStep1 3s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-outline .g-center {
+    animation: timerStep2 3s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-outline .g-bottom {
+    animation: timerStep3 3s infinite;
+}
+#mode-timer:checked ~ .glyph-phone-outline .g-dot-bottom {
+    animation: timerStep4 3s infinite;
+}
+
+/* 4. POLNJENJE: Polnjenje od spodnje pike navzgor */
+#mode-charge:checked ~ .glyph-phone-outline .g-dot-bottom {
+    animation: chargeStep1 2s infinite;
+}
+#mode-charge:checked ~ .glyph-phone-outline .g-bottom {
+    animation: chargeStep2 2s infinite;
+}
+#mode-charge:checked ~ .glyph-phone-outline .g-center {
+    animation: chargeStep3 2s infinite;
+}
+
+/* Keyframes */
+@keyframes glyphBorderPulse {
+    0%, 100% {
+        border-color: #262626;
+        box-shadow: none;
+    }
+    40% {
+        border-color: #ffffff;
+        box-shadow: 0 0 14px rgba(255, 255, 255, 0.85), inset 0 0 8px rgba(255, 255, 255, 0.4);
+    }
+}
+
+@keyframes glyphBgPulse {
+    0%, 100% {
+        background-color: #262626;
+        box-shadow: none;
+    }
+    40% {
+        background-color: #ffffff;
+        box-shadow: 0 0 14px rgba(255, 255, 255, 0.9);
+    }
+}
+
+@keyframes timerStep1 {
+    0%, 20% { border-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.8); }
+    25%, 100% { border-color: #262626; box-shadow: none; }
+}
+@keyframes timerStep2 {
+    0%, 45% { border-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.8); }
+    50%, 100% { border-color: #262626; box-shadow: none; }
+}
+@keyframes timerStep3 {
+    0%, 70% { background-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.9); }
+    75%, 100% { background-color: #262626; box-shadow: none; }
+}
+@keyframes timerStep4 {
+    0%, 90% { background-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.9); }
+    95%, 100% { background-color: #262626; box-shadow: none; }
+}
+
+@keyframes chargeStep1 {
+    0%, 100% { background-color: #262626; box-shadow: none; }
+    20%, 85% { background-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.9); }
+}
+@keyframes chargeStep2 {
+    0%, 35%, 100% { background-color: #262626; box-shadow: none; }
+    45%, 85% { background-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.9); }
+}
+@keyframes chargeStep3 {
+    0%, 60%, 100% { border-color: #262626; box-shadow: none; }
+    70%, 85% { border-color: #ffffff; box-shadow: 0 0 14px rgba(255,255,255,0.85); }
+}
+
+/* Desni stolpec z opisi */
+.glyph-details {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.glyph-item {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #242424;
+}
+
+.glyph-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.glyph-item h3 {
+    font-size: 18px;
+    margin: 12px 0;
+    letter-spacing: 0.5px;
+}
+
+.glyph-item p {
+    color: #999;
+    font-size: 14px;
+    max-width: 540px;
+}
+
+@media (max-width: 900px) {
+    .glyph-showcase {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+}
