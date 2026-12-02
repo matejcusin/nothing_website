@@ -15,7 +15,7 @@
 
 
 
-link do mojega [Githuba](https://github.com/matejcusin)       ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+link do mojega [GitHub](https://github.com/matejcusin)       ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-100000?style=for-the-badge&logo=linux&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-100000?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-100000?style=for-the-badge&logo=mysql&logoColor=white)
