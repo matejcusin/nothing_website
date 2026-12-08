@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="sl">
 
@@ -12,6 +11,14 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Doto:wght@400;700;900&display=swap" rel="stylesheet">
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -30,9 +37,12 @@
                 <li><a href="#why-nothing">Zakaj Nothing?</a></li>
                 <li><a href="#nothing-os">Nothing OS</a></li>
                 <li><a href="#ecosystem">Ekosistem</a></li>
+				<li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Kontakt</a></li>
 				
             </ul>
 			<button id="glyph-toggle" class="nav-button" type="button">GLYPH: FLASH</button>
+			<button id="accessibility-toggle" class="nav-button" type="button" aria-expanded="false" aria-controls="accessibility-panel">DOSTOPNOST</button>
         </nav>
     </header>
 
@@ -650,157 +660,369 @@
 
     </section>
 
-    <!-- PREDSTAVITEV TELEFONOV -->
-    <section id="phones" class="section phones">
+<!-- PREDSTAVITEV TELEFONOV -->
+<section id="phones" class="section phones">
 
-        <div class="section-heading">
+    <div class="section-heading">
+        <p class="overline">04 / OUR DEVICES</p>
+        <h2>MEET THE<br>PHONE SERIES.</h2>
+        <p class="section-description">
+            Klikni na posamezno serijo in razpri vse modele znotraj nje.
+        </p>
+    </div>
 
-            <p class="overline">04 / OUR DEVICES</p>
+    <div class="series-accordion-list">
 
-            <h2>MEET THE<br>PHONE SERIES.</h2>
+        <!-- SERIJA 2 -->
+        <details class="series-box">
+            <summary class="series-header">
+                <div class="series-title-wrap">
+                    <span class="series-tag">SERIES 02</span>
+                    <h3>Nothing Phone (2) serija</h3>
+                </div>
+                <div class="series-meta">
+                    <span class="series-count">3 modeli</span>
+                    <span class="series-toggle-icon" aria-hidden="true">+</span>
+                </div>
+            </summary>
 
-            <p class="section-description">
-                Trije pametni telefoni. Ena prepoznavna filozofija.
-            </p>
+            <div class="series-content">
+                <div class="phone-grid">
 
-        </div>
+                    <!-- PHONE 2 -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">01</span>
+                            <img src="images/phone-2-2.webp"
+                                 alt="Nothing Phone (2) – uradna fotografija telefona">
+                        </div>
 
+                        <div class="phone-info">
+                            <p class="product-category">CLASSIC SERIES · 2023</p>
+                            <h3>Phone (2)</h3>
 
-        <div class="phone-grid">
+                            <p>
+                                Druga generacija Nothing telefona s prozornim steklenim
+                                hrbtom, popolnim Glyph vmesnikom, brezžičnim polnjenjem
+                                in aluminijastim okvirjem.
+                            </p>
 
+                            <ul>
+                                <li><span>Zaslon</span> 6,7" OLED, 120 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 8+ Gen 1</li>
+                                <li><span>Kamere</span> 50 + 50 MP</li>
+                                <li><span>Baterija</span> 4700 mAh (45 W)</li>
+                            </ul>
 
-            <!-- PHONE 3 -->
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>649 €</strong>
+                            </div>
+                        </div>
+                    </article>
 
-            <article class="phone-card">
+                    <!-- PHONE 2A -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">02</span>
+                            <img src="images/phone-2a.webp"
+                                 alt="Nothing Phone (2a) – uradna fotografija telefona">
+                        </div>
 
-                <div class="phone-image">
+                        <div class="phone-info">
+                            <p class="product-category">A SERIES · 2024</p>
+                            <h3>Phone (2a)</h3>
 
-                    <span class="product-number">01</span>
+                            <p>
+                                Dostopnejši model s prozorno zadnjo stranjo, Glyph vmesnikom,
+                                120 Hz AMOLED zaslonom in procesorjem MediaTek Dimensity 7200 Pro.
+                            </p>
 
-                    <img src="images/phone-3.jpg"
-                         alt="Nothing Phone 3 – uradna fotografija telefona">
+                            <ul>
+                                <li><span>Zaslon</span> 6,7" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Dimensity 7200 Pro</li>
+                                <li><span>Kamere</span> 50 + 50 MP (spredaj 32 MP)</li>
+                                <li><span>Baterija</span> 5000 mAh (45 W)</li>
+                            </ul>
+
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>329 €</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PHONE 2A PLUS -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">03</span>
+                            <img src="images/phone-2a-plus.webp"
+                                 alt="Nothing Phone (2a) Plus – uradna fotografija telefona">
+                        </div>
+
+                        <div class="phone-info">
+                            <p class="product-category">A SERIES PLUS · 2024</p>
+                            <h3>Phone (2a) Plus</h3>
+
+                            <p>
+                                Nadgrajena različica modela 2a s hitrejšim čipom Dimensity 7350 Pro,
+                                50 MP sprednjo kamero, kovinskim poudarkom v dizajnu in 50 W
+                                polnjenjem.
+                            </p>
+
+                            <ul>
+                                <li><span>Zaslon</span> 6,7" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Dimensity 7350 Pro</li>
+                                <li><span>Kamere</span> 50 + 50 MP (spredaj 50 MP)</li>
+                                <li><span>Baterija</span> 5000 mAh (50 W)</li>
+                            </ul>
+
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>399 $</strong>
+                            </div>
+                        </div>
+                    </article>
 
                 </div>
+            </div>
+        </details>
 
-                <div class="phone-info">
+        <!-- SERIJA 3 -->
+        <details class="series-box">
+            <summary class="series-header">
+                <div class="series-title-wrap">
+                    <span class="series-tag">SERIES 03</span>
+                    <h3>Nothing Phone (3) serija</h3>
+                </div>
+                <div class="series-meta">
+                    <span class="series-count">3 modeli</span>
+                    <span class="series-toggle-icon" aria-hidden="true">+</span>
+                </div>
+            </summary>
 
-                    <p class="product-category">FLAGSHIP SERIES</p>
+            <div class="series-content">
+                <div class="phone-grid">
 
-                    <h3>Phone (3)</h3>
+                    <!-- PHONE 3 -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">01</span>
+                            <img src="images/phone-3.jpg"
+                                 alt="Nothing Phone 3 – uradna fotografija telefona">
+                        </div>
 
-                    <p>
-                        Najzmogljivejši izmed predstavljenih modelov.
-                        Ponuja napreden sistem kamer, zmogljiv procesor
-                        in novo generacijo svetlobnega sistema Glyph.
-                    </p>
+                        <div class="phone-info">
+                            <p class="product-category">FLAGSHIP SERIES</p>
+                            <h3>Phone (3)</h3>
 
-                    <ul>
-                        <li><span>Zaslon</span> 6,67" AMOLED, 120 Hz</li>
-                        <li><span>Procesor</span> Snapdragon 8s Gen 4</li>
-                        <li><span>Kamere</span> 4 × 50 MP</li>
-                        <li><span>Baterija</span> približno 5150 mAh</li>
-                    </ul>
+                            <p>
+                                Najzmogljivejši izmed predstavljenih modelov.
+                                Ponuja napreden sistem kamer, zmogljiv procesor
+                                in novo generacijo svetlobnega sistema Glyph.
+                            </p>
 
-                    <div class="phone-price">
-                        <span>Začetna cena ob predstavitvi</span>
-                        <strong>699 €</strong>
-                    </div>
+                            <ul>
+                                <li><span>Zaslon</span> 6,67" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 8s Gen 4</li>
+                                <li><span>Kamere</span> 4 × 50 MP</li>
+                                <li><span>Baterija</span> približno 5150 mAh</li>
+                            </ul>
 
-                    
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>699 €</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PHONE 3A -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">02</span>
+                            <img src="images/phone-3a.jpg"
+                                 alt="Nothing Phone 3a – uradna fotografija telefona">
+                        </div>
+
+                        <div class="phone-info">
+                            <p class="product-category">SMART SERIES</p>
+                            <h3>Phone (3a)</h3>
+
+                            <p>
+                                Uravnotežen pametni telefon, ki združuje
+                                sodoben dizajn, kakovosten zaslon,
+                                zmogljive kamere in dobro avtonomijo.
+                            </p>
+
+                            <ul>
+                                <li><span>Zaslon</span> 6,77" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 7s Gen 3</li>
+                                <li><span>Kamere</span> 50 + 50 + 8 MP</li>
+                                <li><span>Baterija</span> 5000 mAh</li>
+                            </ul>
+
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>299 €</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PHONE 3A PRO -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">03</span>
+                            <img src="images/phone-3a-pro.jpg"
+                                 alt="Nothing Phone 3a Pro – uradna fotografija telefona">
+                        </div>
+
+                        <div class="phone-info">
+                            <p class="product-category">PRO SERIES</p>
+                            <h3>Phone (3a) Pro</h3>
+
+                            <p>
+                                Naprednejša različica modela 3a.
+                                Odlikujejo jo predvsem izboljšan sistem kamer,
+                                periskopska kamera in dodatne fotografske možnosti.
+                            </p>
+
+                            <ul>
+                                <li><span>Zaslon</span> 6,77" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 7s Gen 3</li>
+                                <li><span>Kamere</span> 50 + 50 + 8 MP</li>
+                                <li><span>Baterija</span> 5000 mAh</li>
+                            </ul>
+
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>399 €</strong>
+                            </div>
+                        </div>
+                    </article>
 
                 </div>
+            </div>
+        </details>
 
-            </article>
+        <!-- SERIJA 4 -->
+        <details class="series-box">
+            <summary class="series-header">
+                <div class="series-title-wrap">
+                    <span class="series-tag">SERIES 04</span>
+                    <h3>Nothing Phone (4) serija</h3>
+                </div>
+                <div class="series-meta">
+                    <span class="series-count">3 modeli</span>
+                    <span class="series-toggle-icon" aria-hidden="true">+</span>
+                </div>
+            </summary>
 
+            <div class="series-content">
+                <div class="phone-grid">
 
-            <!-- PHONE 3A -->
+                    <!-- PHONE 4A -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">01</span>
+                            <img src="images/phone-4a.avif"
+                                 alt="Nothing Phone (4a) – uradna fotografija telefona">
+                        </div>
 
-            <article class="phone-card">
+                        <div class="phone-info">
+                            <p class="product-category">A SERIES · 2026</p>
+                            <h3>Phone (4a)</h3>
 
-                <div class="phone-image">
+                            <p>
+                                Srednji razred z novim navpičnim Glyph Bar sistemom (63 LED),
+                                50 MP periskopsko kamero s 3,5× optičnim zoomom in
+                                Nothing OS 4.1 (Android 16).
+                            </p>
 
-                    <span class="product-number">02</span>
+                            <ul>
+                                <li><span>Zaslon</span> 6,78" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 7s Gen 4</li>
+                                <li><span>Kamere</span> 50 + 50 + 8 MP</li>
+                                <li><span>Baterija</span> 5080 mAh (50 W)</li>
+                            </ul>
 
-                    <img src="images/phone-3a.jpg"
-                         alt="Nothing Phone 3a – uradna fotografija telefona">
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>349 €</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PHONE 4A PRO -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">02</span>
+                            <img src="images/phone-4a-pro.avif"
+                                 alt="Nothing Phone (4a) Pro – uradna fotografija telefona">
+                        </div>
+
+                        <div class="phone-info">
+                            <p class="product-category">PRO SERIES · 2026</p>
+                            <h3>Phone (4a) Pro</h3>
+
+                            <p>
+                                Naprednejša izvedba z večjim 144 Hz zaslonom, Glyph Matrix
+                                (137 mini LED), ohišjem z zaščito IP65 in zmogljivejšim
+                                procesorjem Snapdragon 7 Gen 4.
+                            </p>
+
+                            <ul>
+                                <li><span>Zaslon</span> 6,83" AMOLED, 144 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 7 Gen 4</li>
+                                <li><span>Kamere</span> 50 + 50 + 8 MP</li>
+                                <li><span>Baterija</span> 5080 mAh (50 W)</li>
+                            </ul>
+
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>479 €</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PHONE 4B -->
+                    <article class="phone-card">
+                        <div class="phone-image">
+                            <span class="product-number">03</span>
+                            <img src="images/phone-4b.webp"
+                                 alt="Nothing Phone (4b) – uradna fotografija telefona">
+                        </div>
+
+                        <div class="phone-info">
+                            <p class="product-category">B SERIES · 2026</p>
+                            <h3>Phone (4b)</h3>
+
+                            <p>
+                                Dostopnejši model serije 4 z ohišjem z zaščito IP64,
+                                Glyph Bar osvetlitvijo, 50 MP glavno kamero in Nothing OS
+                                na osnovi Androida 16.
+                            </p>
+
+                            <ul>
+                                <li><span>Zaslon</span> 6,77" AMOLED, 120 Hz</li>
+                                <li><span>Procesor</span> Snapdragon 6 Gen 4</li>
+                                <li><span>Kamere</span> 50 + 8 MP (spredaj 16 MP)</li>
+                                <li><span>Baterija</span> 5200 mAh (33 W)</li>
+                            </ul>
+
+                            <div class="phone-price">
+                                <span>Začetna cena ob predstavitvi</span>
+                                <strong>329 €</strong>
+                            </div>
+                        </div>
+                    </article>
 
                 </div>
+            </div>
+        </details>
 
-                <div class="phone-info">
+    </div>
 
-                    <p class="product-category">SMART SERIES</p>
-
-                    <h3>Phone (3a)</h3>
-
-                    <p>
-                        Uravnotežen pametni telefon, ki združuje
-                        sodoben dizajn, kakovosten zaslon,
-                        zmogljive kamere in dobro avtonomijo.
-                    </p>
-
-                    <ul>
-                        <li><span>Zaslon</span> 6,77" AMOLED, 120 Hz</li>
-                        <li><span>Procesor</span> Snapdragon 7s Gen 3</li>
-                        <li><span>Kamere</span> 50 + 50 + 8 MP</li>
-                        <li><span>Baterija</span> 5000 mAh</li>
-                    </ul>
-
-                    <div class="phone-price">
-                        <span>Začetna cena ob predstavitvi</span>
-                        <strong> 299 €</strong>
-                    </div>
-
-                    
-
-                </div>
-
-            </article>
-
-
-            <!-- PHONE 3A PRO -->
-
-            <article class="phone-card">
-
-                <div class="phone-image">
-
-                    <span class="product-number">03</span>
-
-                    <img src="images/phone-3a-pro.jpg"
-                         alt="Nothing Phone 3a Pro – uradna fotografija telefona">
-
-                </div>
-
-                <div class="phone-info">
-
-                    <p class="product-category">PRO SERIES</p>
-
-                    <h3>Phone (3a) Pro</h3>
-
-                    <p>
-                        Naprednejša različica modela 3a.
-                        Odlikujejo jo predvsem izboljšan sistem kamer,
-                        periskopska kamera in dodatne fotografske možnosti.
-                    </p>
-
-                    <ul>
-                        <li><span>Zaslon</span> 6,77" AMOLED, 120 Hz</li>
-                        <li><span>Procesor</span> Snapdragon 7s Gen 3</li>
-                        <li><span>Kamere</span> 50 + 50 + 8 MP</li>
-                        <li><span>Baterija</span> 5000 mAh</li>
-                    </ul>
-
-                    <div class="phone-price">
-                        <span>Začetna cena ob predstavitvi</span>
-                        <strong>399 €</strong>
-                    </div>
-
-                </div>
-
-            </article>
-
-        </div>
-
-    </section>
+</section>
 
     <!-- =========================================
         NOTHING ECOSYSTEM
@@ -921,105 +1143,287 @@
         
 
     </section>
+	
+		<!-- PRIMERJAVA TELEFONOV -->
+<section id="specifications" class="section specifications">
 
+    <div class="section-heading reveal">
+        <p class="overline">06 / COMPARISON</p>
+        <h2>TECHNICAL<br>SPECIFICATIONS.</h2>
+        <p class="section-description">
+            Primerjaj poljubna modela ali klikni na serijo za celotno tabelo.
+        </p>
+    </div>
 
-    <!-- PRIMERJAVA TELEFONOV -->
-    <section id="specifications" class="section specifications">
-
-        <div class="section-heading">
-
-            <p class="overline">06 / COMPARISON</p>
-
-            <h2>TECHNICAL<br>SPECIFICATIONS.</h2>
-
-            <p class="section-description">
-                Primerjava glavnih tehničnih značilnosti.
-            </p>
-
+    <div class="compare-tool reveal" id="compare-tool">
+        <div class="compare-head">
+            <div>
+                <h3>Primerjalnik modelov</h3>
+                <p>Izberi dva telefona in takoj vidiš razlike. Pika ● označuje boljšo vrednost.</p>
+            </div>
         </div>
-
-
+        <div class="compare-selects">
+            <div><label for="cmp-a">TELEFON A</label><select id="cmp-a"></select></div>
+            <div><label for="cmp-b">TELEFON B</label><select id="cmp-b"></select></div>
+        </div>
         <div class="table-container">
-
-            <table>
-
-                <thead>
-
-                    <tr>
-                        <th>LASTNOST</th>
-                        <th>PHONE (3)</th>
-                        <th>PHONE (3a)</th>
-                        <th>PHONE (3a) PRO</th>
-                    </tr>
-
-                </thead>
-
-                <tbody>
-
-                    <tr>
-                        <td>Zaslon</td>
-                        <td>AMOLED</td>
-                        <td>AMOLED</td>
-                        <td>AMOLED</td>
-                    </tr>
-
-                    <tr>
-                        <td>Velikost zaslona</td>
-                        <td>6,67"</td>
-                        <td>6,77"</td>
-                        <td>6,77"</td>
-                    </tr>
-
-                    <tr>
-                        <td>Osveževanje</td>
-                        <td>120 Hz</td>
-                        <td>120 Hz</td>
-                        <td>120 Hz</td>
-                    </tr>
-
-                    <tr>
-                        <td>Procesor</td>
-                        <td>Snapdragon 8s Gen 4</td>
-                        <td>Snapdragon 7s Gen 3</td>
-                        <td>Snapdragon 7s Gen 3</td>
-                    </tr>
-
-                    <tr>
-                        <td>Glavne kamere</td>
-                        <td>4 × 50 MP</td>
-                        <td>50 + 50 + 8 MP</td>
-                        <td>50 + 50 + 8 MP</td>
-                    </tr>
-
-                    <tr>
-                        <td>Baterija</td>
-                        <td>5150 mAh*</td>
-                        <td>5000 mAh</td>
-                        <td>5000 mAh</td>
-                    </tr>
-
-                    <tr>
-                        <td>Začetna cena</td>
-                        <td>799 €</td>
-                        <td>349 €</td>
-                        <td>479 €</td>
-                    </tr>
-
-                </tbody>
-
-            </table>
-
+            <table class="compare-table" id="cmp-table" aria-live="polite"></table>
         </div>
+        <p class="compare-note">Cene so začetne cene ob predstavitvi in se po državah razlikujejo.</p>
 
-        
+        <div class="finder">
+            <div>
+                <label for="find-budget">PRORAČUN</label>
+                <select id="find-budget">
+                    <option value="low">do 350 €</option>
+                    <option value="mid" selected>350 – 600 €</option>
+                    <option value="high">nad 600 €</option>
+                </select>
+            </div>
+            <div>
+                <label for="find-pref">KAJ TI JE NAJPOMEMBNEJŠE?</label>
+                <select id="find-pref">
+                    <option value="value">Najboljše razmerje cena/zmogljivost</option>
+                    <option value="camera">Kamera</option>
+                    <option value="battery">Baterija</option>
+                    <option value="display">Zaslon</option>
+                </select>
+            </div>
+            <button class="btn-solid" id="find-btn" type="button">POIŠČI MOJ TELEFON</button>
+            <div class="finder-result" id="find-result" role="status"></div>
+        </div>
+    </div>
 
-    </section>
+    <div class="series-accordion-list">
+
+        <!-- SERIJA 2 -->
+        <details class="series-box">
+            <summary class="series-header">
+                <div class="series-title-wrap">
+                    <span class="series-tag">SERIES 02</span>
+                    <h3>Serija 2 · Specifikacije</h3>
+                </div>
+                <div class="series-meta">
+                    <span class="series-count">3 modeli</span>
+                    <span class="series-toggle-icon" aria-hidden="true">+</span>
+                </div>
+            </summary>
+
+            <div class="series-content">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>LASTNOST</th>
+                                <th>PHONE (2)</th>
+                                <th>PHONE (2a)</th>
+                                <th>PHONE (2a) PLUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Zaslon</td>
+                                <td>OLED</td>
+                                <td>AMOLED</td>
+                                <td>AMOLED</td>
+                            </tr>
+                            <tr>
+                                <td>Velikost zaslona</td>
+                                <td>6,7"</td>
+                                <td>6,7"</td>
+                                <td>6,7"</td>
+                            </tr>
+                            <tr>
+                                <td>Osveževanje</td>
+                                <td>120 Hz</td>
+                                <td>120 Hz</td>
+                                <td>120 Hz</td>
+                            </tr>
+                            <tr>
+                                <td>Procesor</td>
+                                <td>Snapdragon 8+ Gen 1</td>
+                                <td>Dimensity 7200 Pro</td>
+                                <td>Dimensity 7350 Pro</td>
+                            </tr>
+                            <tr>
+                                <td>Glavne kamere</td>
+                                <td>50 + 50 MP</td>
+                                <td>50 + 50 MP (spredaj 32 MP)</td>
+                                <td>50 + 50 MP (spredaj 50 MP)</td>
+                            </tr>
+                            <tr>
+                                <td>Baterija</td>
+                                <td>4700 mAh (45 W)</td>
+                                <td>5000 mAh (45 W)</td>
+                                <td>5000 mAh (50 W)</td>
+                            </tr>
+                            <tr>
+                                <td>Začetna cena</td>
+                                <td>649 €</td>
+                                <td>329 €</td>
+                                <td>399 $</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </details>
+
+        <!-- SERIJA 3 -->
+        <details class="series-box">
+            <summary class="series-header">
+                <div class="series-title-wrap">
+                    <span class="series-tag">SERIES 03</span>
+                    <h3>Serija 3 · Specifikacije</h3>
+                </div>
+                <div class="series-meta">
+                    <span class="series-count">3 modeli</span>
+                    <span class="series-toggle-icon" aria-hidden="true">+</span>
+                </div>
+            </summary>
+
+            <div class="series-content">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>LASTNOST</th>
+                                <th>PHONE (3)</th>
+                                <th>PHONE (3a)</th>
+                                <th>PHONE (3a) PRO</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Zaslon</td>
+                                <td>AMOLED</td>
+                                <td>AMOLED</td>
+                                <td>AMOLED</td>
+                            </tr>
+                            <tr>
+                                <td>Velikost zaslona</td>
+                                <td>6,67"</td>
+                                <td>6,77"</td>
+                                <td>6,77"</td>
+                            </tr>
+                            <tr>
+                                <td>Osveževanje</td>
+                                <td>120 Hz</td>
+                                <td>120 Hz</td>
+                                <td>120 Hz</td>
+                            </tr>
+                            <tr>
+                                <td>Procesor</td>
+                                <td>Snapdragon 8s Gen 4</td>
+                                <td>Snapdragon 7s Gen 3</td>
+                                <td>Snapdragon 7s Gen 3</td>
+                            </tr>
+                            <tr>
+                                <td>Glavne kamere</td>
+                                <td>4 × 50 MP</td>
+                                <td>50 + 50 + 8 MP</td>
+                                <td>50 + 50 + 8 MP</td>
+                            </tr>
+                            <tr>
+                                <td>Baterija</td>
+                                <td>5150 mAh*</td>
+                                <td>5000 mAh</td>
+                                <td>5000 mAh</td>
+                            </tr>
+                            <tr>
+                                <td>Začetna cena</td>
+                                <td>799 €</td>
+                                <td>329 €</td>
+                                <td>459 €</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </details>
+
+        <!-- SERIJA 4 -->
+        <details class="series-box">
+            <summary class="series-header">
+                <div class="series-title-wrap">
+                    <span class="series-tag">SERIES 04</span>
+                    <h3>Serija 4 · Specifikacije</h3>
+                </div>
+                <div class="series-meta">
+                    <span class="series-count">3 modeli</span>
+                    <span class="series-toggle-icon" aria-hidden="true">+</span>
+                </div>
+            </summary>
+
+            <div class="series-content">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>LASTNOST</th>
+                                <th>PHONE (4a)</th>
+                                <th>PHONE (4a) PRO</th>
+                                <th>PHONE (4b)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Zaslon</td>
+                                <td>AMOLED</td>
+                                <td>AMOLED</td>
+                                <td>AMOLED</td>
+                            </tr>
+                            <tr>
+                                <td>Velikost zaslona</td>
+                                <td>6,78"</td>
+                                <td>6,83"</td>
+                                <td>6,77"</td>
+                            </tr>
+                            <tr>
+                                <td>Osveževanje</td>
+                                <td>120 Hz</td>
+                                <td>144 Hz</td>
+                                <td>120 Hz</td>
+                            </tr>
+                            <tr>
+                                <td>Procesor</td>
+                                <td>Snapdragon 7s Gen 4</td>
+                                <td>Snapdragon 7 Gen 4</td>
+                                <td>Snapdragon 6 Gen 4</td>
+                            </tr>
+                            <tr>
+                                <td>Glavne kamere</td>
+                                <td>50 + 50 + 8 MP</td>
+                                <td>50 + 50 + 8 MP</td>
+                                <td>50 + 8 MP (spredaj 16 MP)</td>
+                            </tr>
+                            <tr>
+                                <td>Baterija</td>
+                                <td>5080 mAh (50 W)</td>
+                                <td>5080 mAh (50 W)</td>
+                                <td>5200 mAh (33 W)</td>
+                            </tr>
+                            <tr>
+                                <td>Začetna cena</td>
+                                <td>349 €</td>
+                                <td>479 €</td>
+                                <td>329 €</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </details>
+
+    </div>
+
+</section>
 
 
     <!-- ZAKAJ NOTHING -->
     <section id="why-nothing" class="section why-nothing">
 
-        <div class="section-heading">
+        <div class="section-heading reveal">
 
             <p class="overline">07 / THE EXPERIENCE</p>
 
@@ -1034,7 +1438,7 @@
 
         <div class="features-grid">
 
-            <div class="feature">
+            <div class="feature reveal">
 
                 <span class="feature-number">01</span>
 
@@ -1049,7 +1453,7 @@
             </div>
 
 
-            <div class="feature">
+            <div class="feature reveal">
 
                 <span class="feature-number">02</span>
 
@@ -1064,7 +1468,7 @@
             </div>
 
 
-            <div class="feature">
+            <div class="feature reveal">
 
                 <span class="feature-number">03</span>
 
@@ -1079,7 +1483,7 @@
             </div>
 
 
-            <div class="feature">
+            <div class="feature reveal">
 
                 <span class="feature-number">04</span>
 
@@ -1094,7 +1498,7 @@
             </div>
 
 
-            <div class="feature">
+            <div class="feature reveal">
 
                 <span class="feature-number">05</span>
 
@@ -1108,7 +1512,7 @@
             </div>
 
 
-            <div class="feature">
+            <div class="feature reveal">
 
                 <span class="feature-number">06</span>
 
@@ -1126,21 +1530,53 @@
 
     </section>
 
+    <!-- FAQ -->
+    <section id="faq" class="section faq-section">
+        <div class="faq-wrap">
+            <div class="faq-side reveal">
+                <p class="overline">09 / QUESTIONS</p>
+                <h2 style="font-size:clamp(38px,6vw,65px);line-height:1.05;letter-spacing:-3px;font-weight:800;">POGOSTA<br>VPRAŠANJA.</h2>
+                <p>Ne najdeš odgovora? Piši nam preko kontaktnega obrazca spodaj.</p>
+            </div>
+            <div class="faq-list reveal">
+                <details class="faq-item" open><summary>Kaj je Glyph vmesnik?</summary><p>Glyph je sistem svetlobnih elementov na zadnji strani telefona. Z različnimi vzorci sporoča klice, obvestila, časovnike ali stanje polnjenja, ne da bi bilo treba pogledati zaslon.</p></details>
+                <details class="faq-item"><summary>Na čem temelji Nothing OS?</summary><p>Nothing OS temelji na Androidu, vendar ima lasten minimalističen videz, pikčasto tipografijo, prilagodljive widgete in manj nepotrebnih aplikacij.</p></details>
+                <details class="faq-item"><summary>Kateri model Nothing izbrati?</summary><p>Če iščeš najboljše razmerje med ceno in zmogljivostjo, so zanimive serije (a) in (b). Za najzmogljivejšo izkušnjo izberi flagship. Pomagaj si lahko s primerjalnikom zgoraj.</p></details>
+                <details class="faq-item"><summary>Kaj je CMF by Nothing?</summary><p>CMF je podznamka Nothing z dostopnejšimi izdelki, kot so pametne ure, slušalke in telefoni, s poudarkom na barvah in uporabnosti.</p></details>
+                <details class="faq-item"><summary>Je ta stran uradna stran Nothing?</summary><p>Ne. To je neodvisen konceptni projekt, ustvarjen za predstavitev znamke. Uradne informacije in nakup najdeš na nothing.tech.</p></details>
+            </div>
+        </div>
+    </section>
 
-    <!-- ZAKLJUČEK -->
-    <section class="final-section">
+    <!-- KONTAKT -->
+    <section id="contact" class="section contact-section">
+        <div class="section-heading reveal">
+            <p class="overline">10 / GET IN TOUCH</p>
+            <h2>KONTAKT.</h2>
+            <p class="section-description">Vprašanja, predlogi ali sodelovanje – odgovorimo v nekaj dneh.</p>
+        </div>
+        <div class="contact-wrap">
+            <div class="contact-info reveal">
+                <div class="contact-item"><small>E-POŠTA</small><a href="mailto:matej.cusin12@gmail.com">matej.cusin12@gmail.com</a></div>
+                <div class="contact-item"><small>LOKACIJA</small><p>Nova Gorica, Slovenija</p></div>
+                <div class="contact-item"><small>ODZIVNI ČAS</small><p>Običajno v 48 urah</p></div>
+            </div>
 
-        <p class="overline">08 / THE FUTURE</p>
-
-        <h2>MAKE IT<br><span>DIFFERENT.</span></h2>
-
-        <p>
-            Nothing dokazuje, da tehnologija ni nujno dolgočasna.
-            Z združevanjem inovacij, preprostosti in prepoznavnega
-            dizajna ustvarja drugačno uporabniško izkušnjo.
-        </p>
-
-
+            <form class="contact-form reveal" id="contact-form" novalidate>
+                <div class="form-row">
+                    <div class="form-field"><label for="c-name">IME</label><input id="c-name" name="name" type="text" autocomplete="name" required><div class="field-error">Vnesi svoje ime.</div></div>
+                    <div class="form-field"><label for="c-email">E-POŠTA</label><input id="c-email" name="email" type="email" autocomplete="email" required><div class="field-error">Vnesi veljaven e-naslov.</div></div>
+                </div>
+                <div class="form-field"><label for="c-topic">TEMA</label>
+                    <select id="c-topic" name="topic"><option>Splošno vprašanje</option><option>Pomoč pri izbiri telefona</option><option>Predlog za stran</option><option>Sodelovanje</option></select>
+                </div>
+                <div class="form-field"><label for="c-msg">SPOROČILO</label><textarea id="c-msg" name="message" required minlength="10"></textarea><div class="field-error">Sporočilo naj ima vsaj 10 znakov.</div></div>
+                <label class="check-row"><input type="checkbox" id="c-consent" required> <span>Strinjam se z <a data-modal="privacy">politiko zasebnosti</a>.</span></label>
+                <div class="field-error" id="consent-error" style="display:none;color:#ff6b6b;font-size:11px;">Za pošiljanje potrdi soglasje.</div>
+                <button class="btn-solid" type="submit">POŠLJI SPOROČILO</button>
+                <div class="form-status" id="form-status" role="status"></div>
+            </form>
+        </div>
     </section>
 
     </main>
@@ -1148,175 +1584,73 @@
 
     <!-- NOGA SPLETNE STRANI -->
     <footer>
-
-        <div class="footer-top">
-
-            <a href="#home" class="logo">NOTHING</a>
-
-            <p>TECHNOLOGY WITH A DIFFERENT PERSPECTIVE.</p>
-
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">NOTHING</a>
+                <p>Technology with a different perspective. Neodvisen konceptni projekt.</p>
+                <div class="social">
+                    <a href="https://www.instagram.com/nothing" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+                    <a href="https://x.com/nothing" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+                    <a href="https://www.youtube.com/@nothing" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4>RAZIŠČI</h4><ul>
+                <li><a href="#glyph">Glyph</a></li><li><a href="#nothing-os">Nothing OS</a></li><li><a href="#phones">Telefoni</a></li><li><a href="#ecosystem">Ekosistem</a></li></ul></div>
+            <div class="footer-col"><h4>INFO</h4><ul>
+                <li><a href="#specifications">Primerjava</a></li><li><a href="#timeline">Zgodovina</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Kontakt</a></li></ul></div>
+            <div class="footer-col"><h4>PRAVNO</h4><ul>
+                <li><button type="button" data-modal="privacy">Zasebnost</button></li>
+                <li><button type="button" data-modal="terms">Pogoji uporabe</button></li>
+                <li><button type="button" id="cookie-settings">Piškotki</button></li></ul></div>
         </div>
 
         <hr>
 
         <div class="footer-bottom">
-
-            <p>© 2026 NOTHING CONCEPT PROJECT.</p>
-
-            <div class="footer-links">
-
-            </div>
-
+            <p>© 2026 NOTHING CONCEPT PROJECT. NI URADNA STRAN PODJETJA NOTHING.</p>
+            <div class="footer-links"><a href="#home">NAZAJ NA VRH ↑</a></div>
         </div>
-
     </footer>
-	<!-- PLAVAJOČI GLYPH INDIKATOR -->
-<div class="glyph-hud" aria-hidden="true">
-    <div class="glyph-pill glyph-top"></div>
-    <div class="glyph-track">
-        <div class="glyph-fill" id="glyph-scroll-bar"></div>
+
+    <!-- PRAVNI MODALI -->
+    <div class="modal" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="mp-title">
+        <div class="modal-box"><button class="modal-close" type="button" aria-label="Zapri">×</button>
+            <h3 id="mp-title">Politika zasebnosti</h3>
+            <p>To je neprofitni konceptni projekt. Podatke, ki jih vneseš v obrazce, ta stran ne pošilja na strežnik in jih ne shranjuje.</p>
+            <h4>PIŠKOTKI IN SHRANJEVANJE</h4><p>Stran v brskalniku shrani le tvojo izbiro glede piškotkov (localStorage). Analitike in oglaševalskih sledilnikov ni.</p>
+            <h4>TVOJE PRAVICE</h4><p>Izbiro lahko kadarkoli ponastaviš v nogi strani pod »Piškotki«. Če boš stran povezal s pravim zaledjem, to besedilo prilagodi in ga preveri s pravnikom.</p>
+        </div>
     </div>
-    <div class="glyph-dot"></div>
-</div>
+    <div class="modal" id="modal-terms" role="dialog" aria-modal="true" aria-labelledby="mt-title">
+        <div class="modal-box"><button class="modal-close" type="button" aria-label="Zapri">×</button>
+            <h3 id="mt-title">Pogoji uporabe</h3>
+            <p>Stran je izdelana kot učni in konceptni projekt. Nothing ter imena izdelkov so last njihovih lastnikov. Podatki o izdelkih so informativni; za natančne podatke in cene obišči nothing.tech.</p>
+            <h4>ODGOVORNOST</h4><p>Avtor ne jamči za popolnost ali točnost informacij.</p>
+        </div>
+    </div>
 
-<script>
-    // 1. GLYPH SCROLL & FLASH EFEKT
-    const scrollBar = document.getElementById('glyph-scroll-bar');
-    const glyphHud = document.querySelector('.glyph-hud');
-    const glyphBtn = document.getElementById('glyph-toggle');
+    <!-- PIŠKOTKI -->
+    <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Obvestilo o piškotkih">
+        <h4>PIŠKOTKI</h4>
+        <p>Stran uporablja le nujno shranjevanje za pomnjenje tvoje izbire. Brez sledenja. Več v <a data-modal="privacy" style="text-decoration:underline;cursor:pointer;">politiki zasebnosti</a>.</p>
+        <div class="cookie-actions">
+            <button type="button" class="accept" id="cookie-accept">SPREJMI</button>
+            <button type="button" id="cookie-decline">SAMO NUJNO</button>
+        </div>
+    </div>
 
-    window.addEventListener('scroll', () => {
-        const scrollTop = window.scrollY;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-        scrollBar.style.height = progress + '%';
-    });
+    <button class="to-top" id="to-top" type="button" aria-label="Nazaj na vrh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
-    function triggerGlyphFlash() {
-        glyphHud.classList.add('glyph-flash');
-        setTimeout(() => glyphHud.classList.remove('glyph-flash'), 450);
-    }
+	<!-- PLAVAJOČI GLYPH INDIKATOR -->
+	<div class="glyph-hud" aria-hidden="true">
+		<div class="glyph-pill glyph-top"></div>
+		<div class="glyph-track">
+			<div class="glyph-fill" id="glyph-scroll-bar"></div>
+		</div>
+		<div class="glyph-dot"></div>
+	</div>
 
-    glyphBtn.addEventListener('click', triggerGlyphFlash);
-    document.querySelectorAll('a, .phone-card, .feature').forEach(el => {
-        el.addEventListener('mouseenter', () => {
-            glyphHud.classList.add('glyph-pulse');
-            setTimeout(() => glyphHud.classList.remove('glyph-pulse'), 200);
-        });
-    });
-
-    // 2. INTERAKTIVNA DOT-MATRIX MREŽA V HERO SEKCIJI
-    const canvas = document.getElementById('matrix-canvas');
-    const ctx = canvas.getContext('2d');
-    const hero = document.querySelector('.hero');
-    let mouse = { x: -1000, y: -1000 };
-
-    function resizeCanvas() {
-        canvas.width = hero.offsetWidth;
-        canvas.height = hero.offsetHeight;
-    }
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    hero.addEventListener('mousemove', (e) => {
-        const rect = hero.getBoundingClientRect();
-        mouse.x = e.clientX - rect.left;
-        mouse.y = e.clientY - rect.top;
-    });
-
-    hero.addEventListener('mouseleave', () => {
-        mouse.x = -1000;
-        mouse.y = -1000;
-    });
-
-    function drawMatrix() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        const spacing = 24;
-
-        for (let x = spacing / 2; x < canvas.width; x += spacing) {
-            for (let y = spacing / 2; y < canvas.height; y += spacing) {
-                const dx = mouse.x - x;
-                const dy = mouse.y - y;
-                const dist = Math.sqrt(dx * dx + dy * dy);
-                const maxDist = 140;
-
-                ctx.beginPath();
-                if (dist < maxDist) {
-                    const intensity = 1 - dist / maxDist;
-                    const radius = 1.2 + intensity * 2.5;
-                    ctx.arc(x, y, radius, 0, Math.PI * 2);
-                    // Najbližje pikice zasvetijo rdeče, ostale belo
-                    ctx.fillStyle = dist < 45 
-                        ? `rgba(230, 57, 57, ${0.4 + intensity * 0.6})` 
-                        : `rgba(255, 255, 255, ${0.15 + intensity * 0.85})`;
-                } else {
-                    ctx.arc(x, y, 1.1, 0, Math.PI * 2);
-                    ctx.fillStyle = '#262626';
-                }
-                ctx.fill();
-            }
-        }
-        requestAnimationFrame(drawMatrix);
-    }
-    drawMatrix();
-
-
-/* =========================================
-   NOTHING OS – SCREEN SWITCHING & WIDGETS
-========================================= */
-
-const osControls = document.querySelectorAll('.os-control');
-const osHome = document.getElementById('os-home');
-const osLock = document.getElementById('os-lock');
-const unlockBtn = document.getElementById('os-unlock-btn');
-const btToggle = document.getElementById('os-bt-toggle');
-const musicToggle = document.getElementById('os-music-toggle');
-const musicIcon = document.getElementById('os-music-icon');
-
-function switchOsScreen(screen) {
-    osControls.forEach(control => {
-        control.classList.toggle('active', control.dataset.screen === screen);
-    });
-
-    if (screen === 'home') {
-        osHome.classList.add('active');
-        osLock.classList.remove('active');
-    } else {
-        osLock.classList.add('active');
-        osHome.classList.remove('active');
-    }
-}
-
-osControls.forEach(button => {
-    button.addEventListener('click', () => {
-        switchOsScreen(button.dataset.screen);
-    });
-});
-
-// Klik na prstni odtis odklene telefon
-if (unlockBtn) {
-    unlockBtn.addEventListener('click', () => switchOsScreen('home'));
-}
-
-// Interaktivno stikalo za slušalke (Ear 2)
-if (btToggle) {
-    btToggle.addEventListener('click', () => {
-        btToggle.classList.toggle('active');
-        const status = btToggle.querySelector('small');
-        status.textContent = btToggle.classList.contains('active')
-            ? 'Povezano · 85%'
-            : 'Izklopljeno';
-    });
-}
-
-// Interaktivni gumb za glasbo
-if (musicToggle && musicIcon) {
-    musicToggle.addEventListener('click', () => {
-        const isPlaying = musicToggle.classList.toggle('playing');
-        musicIcon.textContent = isPlaying ? '❚❚' : '▶';
-    });
-}
-
-</script>
+	<script src="script.js" defer></script>
 </body>
 </html>
+```[cite: 4]
