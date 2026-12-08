@@ -252,9 +252,9 @@
         { id: 'p2',   name: 'Phone (2)',      year: 2023, size: 6.7,  hz: 120, panel: 'OLED',   chip: 'Snapdragon 8+ Gen 1',  cam: '50 + 50 MP',            mah: 4700, w: 45, price: 649, cur: '€' },
         { id: 'p2a',  name: 'Phone (2a)',     year: 2024, size: 6.7,  hz: 120, panel: 'AMOLED', chip: 'Dimensity 7200 Pro',   cam: '50 + 50 MP (spredaj 32 MP)', mah: 5000, w: 45, price: 329, cur: '€' },
         { id: 'p2ap', name: 'Phone (2a) Plus',year: 2024, size: 6.7,  hz: 120, panel: 'AMOLED', chip: 'Dimensity 7350 Pro',   cam: '50 + 50 MP (spredaj 50 MP)', mah: 5000, w: 50, price: 399, cur: '$' },
-        { id: 'p3',   name: 'Phone (3)',      year: 2025, size: 6.67, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 8s Gen 4',  cam: '4 × 50 MP',             mah: 5150, w: null, price: 799, cur: '€' },
-        { id: 'p3a',  name: 'Phone (3a)',     year: 2025, size: 6.77, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 7s Gen 3',  cam: '50 + 50 + 8 MP',        mah: 5000, w: null, price: 329, cur: '€' },
-        { id: 'p3ap', name: 'Phone (3a) Pro', year: 2025, size: 6.77, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 7s Gen 3',  cam: '50 + 50 + 8 MP',        mah: 5000, w: null, price: 459, cur: '€' },
+        { id: 'p3',   name: 'Phone (3)',      year: 2025, size: 6.67, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 8s Gen 4',  cam: '4 × 50 MP',             mah: 5150, w: 65, price: 799, cur: '€' },
+        { id: 'p3a',  name: 'Phone (3a)',     year: 2025, size: 6.77, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 7s Gen 3',  cam: '50 + 50 + 8 MP',        mah: 5000, w: 50, price: 329, cur: '€' },
+        { id: 'p3ap', name: 'Phone (3a) Pro', year: 2025, size: 6.77, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 7s Gen 3',  cam: '50 + 50 + 8 MP',        mah: 5000, w: 50, price: 459, cur: '€' },
         { id: 'p4a',  name: 'Phone (4a)',     year: 2026, size: 6.78, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 7s Gen 4',  cam: '50 + 50 + 8 MP',        mah: 5080, w: 50, price: 349, cur: '€' },
         { id: 'p4ap', name: 'Phone (4a) Pro', year: 2026, size: 6.83, hz: 144, panel: 'AMOLED', chip: 'Snapdragon 7 Gen 4',   cam: '50 + 50 + 8 MP',        mah: 5080, w: 50, price: 479, cur: '€' },
         { id: 'p4b',  name: 'Phone (4b)',     year: 2026, size: 6.77, hz: 120, panel: 'AMOLED', chip: 'Snapdragon 6 Gen 4',   cam: '50 + 8 MP (spredaj 16 MP)', mah: 5200, w: 33, price: 329, cur: '€' }

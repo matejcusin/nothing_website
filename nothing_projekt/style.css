@@ -592,7 +592,6 @@ tbody tr:hover {
     font-size: 14px;
 }
 
-
 /* =================================
    FOOTER
 ================================= */
@@ -844,7 +843,7 @@ header {
 
 .glyph-track {
     width: 6px;
-    height: 130px;
+    height: 300px;
     border-radius: 99px;
     background-color: #1f1f1f;
     overflow: hidden;
@@ -2925,7 +2924,6 @@ header.scrolled .navbar {
 .section-heading h2,
 .faq-side h2,
 .final-section h2,
-.big-number,
 .design-banner h3,
 .os-info-highlight strong,
 .tl-year,
@@ -2987,7 +2985,7 @@ header.scrolled .navbar {
 th {
     font-family: var(--mono);
 }
-.overline { letter-spacing: 3px; font-size: 11px; }
+.overline { letter-spacing: 3px; font-size: 15px; }
 .overline::before { content: "● "; letter-spacing: 0; }
 .logo { font-family: var(--doto); font-weight: 900; letter-spacing: 1px; font-size: 28px; }
 .nav-links a { font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .5px; }
@@ -3010,7 +3008,7 @@ th {
 .nav-links a { white-space: nowrap; }
 @media (min-width: 1281px) {
     .nav-links { gap: 22px; }
-    .nav-links a { font-size: 11px; letter-spacing: 0; }
+    .nav-links a { font-size: 14px; letter-spacing: 0; }
     .nav-button { white-space: nowrap; font-size: 10px; padding: 10px 14px; }
 }
 
@@ -3328,4 +3326,237 @@ html.a11y-reduce-motion #matrix-canvas {
 html.a11y-reduce-motion .hero {
     background-image: radial-gradient(#292929 1px, transparent 1px) !important;
     background-size: 22px 22px;
+}
+/* Skrije scrollbar, vendar ohrani možnost scrollanja */
+html {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* Starejši Edge */
+}
+
+html::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+/* =========================================
+   NOTHING PHONE (1) – POUDARJEN PRVI TELEFON
+========================================= */
+
+.phone1-feature {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 0;
+    margin-bottom: 40px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    background: radial-gradient(circle at top left, #191919, #0c0c0c 70%);
+    transition: border-color .35s ease, box-shadow .35s ease;
+}
+
+.phone1-feature:hover {
+    border-color: var(--red);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .5);
+}
+
+.phone1-media {
+    position: relative;
+    min-height: 560px;
+    padding: 60px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        radial-gradient(circle at center, #262626, #111 75%);
+    background-size: cover;
+    border-right: 1px solid #292929;
+}
+
+.phone1-media::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(#3a3a3a 1px, transparent 1px);
+    background-size: 18px 18px;
+    opacity: .35;
+    pointer-events: none;
+}
+
+.phone1-media img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-height: 690px;
+    object-fit: contain;
+    filter: drop-shadow(0 25px 45px #000);
+    transition: transform .5s ease;
+}
+
+.phone1-feature:hover .phone1-media img {
+    transform: scale(1.04);
+}
+
+.phone1-badge {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    z-index: 2;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #fff;
+    background: var(--red);
+    padding: 7px 12px;
+    border-radius: 999px;
+}
+
+.phone1-caption {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid #555;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+.phone1-body {
+    padding: 50px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.phone1-body h3 {
+    font-family: var(--doto);
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+    margin: 10px 0 22px;
+}
+
+.phone1-lead {
+    font-size: 17px;
+    color: #ddd;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.phone1-text {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 28px;
+}
+
+.phone1-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 26px;
+}
+
+.phone1-stats div {
+    padding: 16px 12px;
+    border: 1px solid #2c2c2c;
+    border-radius: 6px;
+    background: #101010;
+    text-align: center;
+}
+
+.phone1-stats strong {
+    display: block;
+    font-family: var(--dot);
+    font-size: 26px;
+    font-weight: 400;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.phone1-stats span {
+    display: block;
+    margin-top: 6px;
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #777;
+}
+
+.phone1-specs {
+    list-style: none;
+    margin-bottom: 26px;
+}
+
+.phone1-specs li {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #292929;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.phone1-specs li span {
+    color: #fff;
+    font-weight: bold;
+}
+
+.phone1-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.phone1-footer .phone-price {
+    border-top: none;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.phone1-note {
+    font-size: 12px;
+    color: #777;
+    max-width: 260px;
+    border-left: 2px solid var(--red);
+    padding-left: 14px;
+}
+
+@media (max-width: 1000px) {
+    .phone1-feature {
+        grid-template-columns: 1fr;
+    }
+    .phone1-media {
+        min-height: 420px;
+        border-right: none;
+        border-bottom: 1px solid #292929;
+    }
+    .phone1-body {
+        padding: 38px 28px;
+    }
+}
+
+@media (max-width: 650px) {
+    .phone1-media {
+        min-height: 340px;
+        padding: 55px 20px 28px;
+    }
+    .phone1-media img {
+        max-height: 300px;
+    }
+    .phone1-body {
+        padding: 30px 20px;
+    }
+    .phone1-stats {
+        grid-template-columns: 1fr;
+    }
+    .phone1-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 }
