@@ -3560,3 +3560,109 @@ html::-webkit-scrollbar {
         align-items: flex-start;
     }
 }
+
+
+/* =========================================
+   MOBILNI POGLED – BURGER MENI IN POPRAVKI
+   (vse v media queryjih; PC pogled ≥1281px ostane nespremenjen)
+========================================= */
+
+@media (max-width: 1280px) {
+    /* backdrop-filter na .navbar bi ujel position:fixed meni, zato ga tu izklopimo */
+    header.scrolled .navbar {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background-color: rgba(8, 8, 8, 0.96);
+    }
+
+    .menu-toggle {
+        flex-shrink: 0;
+        min-width: 42px;
+    }
+
+    .navbar > .logo,
+    .navbar > .nav-button {
+        flex-shrink: 0;
+    }
+
+    /* gumbi v vrstici levo od burger ikone */
+    #glyph-toggle { margin-left: auto; }
+
+    /* meni naj bo vedno višji od vsebine in naj se da pomikati */
+    .nav-links {
+        height: 100dvh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-links {
+        justify-content: flex-start !important;
+    }
+    .nav-links li:first-child { margin-top: auto; }
+    .nav-links li:last-child { margin-bottom: auto; }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+    }
+
+    .nav-backdrop {
+        height: 100dvh;
+    }
+
+    /* odprt meni mora biti nad piškotki, dostopnostjo in drugimi plavajočimi elementi */
+    header:has(.nav-links.open) { z-index: 1500; }
+    body:has(.nav-links.open) .cookie-banner,
+    body:has(.nav-links.open) .to-top,
+    body:has(.nav-links.open) .glyph-hud { visibility: hidden; }
+}
+
+@media (max-width: 800px) {
+    /* nav-links je position:fixed, zato logo ostane levo, gumbi pa desno */
+    .navbar { padding-left: 4%; padding-right: 4%; }
+}
+
+@media (max-width: 650px) {
+    .logo { font-size: 24px; }
+    .navbar { min-height: 70px; padding-top: 14px; padding-bottom: 14px; gap: 10px !important; }
+    header.scrolled .navbar { min-height: 64px; }
+
+    .nav-links {
+        padding: 90px 28px 40px;
+    }
+
+    /* vsi trije gumbi ostanejo v vrstici, le manjši */
+    .nav-button { padding: 8px 10px; font-size: 8px; letter-spacing: 0.5px; line-height: 1.2; white-space: nowrap; }
+
+    /* Plošče in modali naj ne presegajo zaslona */
+    .accessibility-panel {
+        top: 78px;
+        right: 16px;
+        left: 16px;
+        width: auto;
+        max-height: calc(100dvh - 100px);
+    }
+
+    img, svg, video, canvas { max-width: 100%; }
+
+    .os-showcase,
+    .glyph-showcase {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 45px;
+    }
+}
+
+@media (max-width: 400px) {
+    .logo { font-size: 20px; }
+    .navbar { gap: 6px !important; }
+    .nav-button { padding: 7px 8px; font-size: 7px; letter-spacing: 0; }
+    .menu-toggle { width: 38px; height: 38px; min-width: 38px; }
+    .menu-toggle span { left: 10px; }
+    .menu-toggle span:nth-child(1) { top: 12px; }
+    .menu-toggle span:nth-child(2) { top: 18px; }
+    .menu-toggle span:nth-child(3) { top: 24px; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) { top: 18px; }
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) { top: 18px; }
+    .os-phone { width: min(290px, 100%); }
+}
