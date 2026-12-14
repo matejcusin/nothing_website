@@ -256,10 +256,28 @@ section {
 }
 
 .about-highlight {
+    align-self: start;
+    margin-top: -270px;
     padding: 30px;
     border: 1px solid #333;
     border-radius: 5px;
     text-align: center;
+}
+
+.founder-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 4px;
+    border: 1px solid #333;
+    margin-bottom: 10px;
+    filter: grayscale(100%) contrast(1.08);
+    display: block;
+}
+
+.about-highlight .founder-label {
+    margin-bottom: 0;
 }
 
 .big-number {
@@ -3665,4 +3683,85 @@ html::-webkit-scrollbar {
     .menu-toggle[aria-expanded="true"] span:nth-child(1) { top: 18px; }
     .menu-toggle[aria-expanded="true"] span:nth-child(3) { top: 18px; }
     .os-phone { width: min(290px, 100%); }
+}
+
+.about-mini-timeline {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 32px;
+    padding-top: 22px;
+    border-top: 1px solid #262626;
+}
+
+.about-mini-timeline::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    left: 6px;
+    right: 6px;
+    height: 1px;
+    background: linear-gradient(90deg, #e63939, #333);
+}
+
+.about-tl-item {
+    position: relative;
+    padding-top: 20px;
+}
+
+.about-tl-item::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #0c0c0c;
+    border: 2px solid #e63939;
+}
+
+.about-tl-year {
+    display: block;
+    font-family: var(--dot);
+    font-size: 20px;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.1;
+    margin-top: 4px;
+}
+
+.about-tl-item strong {
+    display: block;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #e63939;
+    text-transform: uppercase;
+    margin-top: 6px;
+}
+
+.about-tl-item p {
+    font-size: 12px;
+    color: #999;
+    margin: 6px 0 0;
+    line-height: 1.45;
+}
+
+@media (max-width: 650px) {
+    .about-mini-timeline {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .about-mini-timeline::before {
+        display: none;
+    }
+    .about-tl-item {
+        padding-top: 0;
+        padding-left: 18px;
+    }
+    .about-tl-item::before {
+        top: 6px;
+    }
 }
